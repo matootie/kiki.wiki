@@ -1,5 +1,3 @@
-# Levels
-
 Levels is a plugin run by Kiki that awards active members of the community with a server wide ranking, and experience they can use to unlock special awards.
 
 _The plugin is still in development._
